@@ -1,0 +1,4 @@
+Bu güvenli bir test dosyasıdır.
+Herhangi bir zararlı içerik bulunmamaktadır.
+Bu dosya tarama sonucunda temiz olarak görünmelidir.
+

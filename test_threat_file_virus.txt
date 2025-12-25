@@ -1,0 +1,6 @@
+Bu dosya bir test dosyasıdır.
+İçinde MALWARE_TEST_SIGNATURE_1 imzası bulunmaktadır.
+Bu dosya tarama sonucunda tehlikeli olarak görünmelidir.
+
+MALWARE_TEST_SIGNATURE_1
+
